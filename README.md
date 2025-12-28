@@ -1,74 +1,77 @@
-# C Konsol Tetris Oyunu
+# C Console Tetris Game
 
-Bu proje, C programlama dili kullanılarak geliştirilmiş, komut satırı (terminal/konsol) üzerinde çalışan dinamik bir Tetris oyunudur. Proje, matris manipülasyonları, bellek yönetimi ve temel oyun algoritması mantığını sergilemek amacıyla hazırlanmıştır.
+![Language](https://img.shields.io/badge/language-C-blue.svg)
 
-## 🚀 Özellikler
+This project is a dynamic Tetris game developed using the C programming language, designed to run on the command line (console/terminal). It demonstrates matrix manipulation, memory management, and core game algorithm logic.
 
-* **Dinamik Oyun Alanı:** Kullanıcı, oyun başlangıcında haritanın genişlik (taban) ve yükseklik (kenar) boyutlarını kendisi belirleyebilir.
-* **Özgün Döndürme Mekanizması:** Bloklar, saat yönünde istenilen sayıda döndürülebilir.
-* **Gelişmiş Skor Sistemi:** Tamamlanan satırlar otomatik olarak temizlenir ve puan, harita boyutuna göre dinamik olarak hesaplanır.
-* **Yüksek Skor Takibi:** Oyun oturumu boyunca elde edilen en yüksek skor hafızada tutulur.
-* **Rastgele Blok Üretimi:** 10 farklı blok varyasyonu rastgele olarak oluşturulur.
+## 🚀 Features
 
-## 🛠 Kurulum ve Çalıştırma
+* **Dynamic Playground:** Users can define the width (base) and height (edge) of the game map at the start.
+* **Unique Rotation Mechanism:** Blocks can be rotated clockwise by a user-specified number of turns.
+* **Advanced Scoring:** Completed rows are cleared automatically, and the score is calculated dynamically based on map size.
+* **High Score Tracking:** The highest score achieved is stored in memory during the session.
+* **Random Block Generation:** 10 different block variations are generated randomly.
 
-Bu projeyi bilgisayarınızda çalıştırmak için **GCC** gibi bir C derleyicisine ihtiyacınız vardır.
+## 🛠 Installation & Usage
 
-1.  **Projeyi Klonlayın:**
+To run this project, you need a C compiler like **GCC**.
+
+### 1. Clone the Repository
+```bash
+git clone https://github.com/1Gursel8/console-tetris-c.git
+cd console-tetris-c
+```
+
+### 2. Compile
+```bash
+gcc main.c -o tetris
+```
+
+### 3. Run
+* **Windows:**
     ```bash
-    git clone https://github.com/1Gursel8/console-tetris-c.git
-    cd console-tetris-c
+    tetris.exe
+    ```
+* **Mac/Linux:**
+    ```bash
+    ./tetris
     ```
 
-2.  **Kodu Derleyin:**
-    ```bash
-    gcc main.c -o tetris
-    ```
+## 🎮 How to Play
 
-3.  **Oyunu Başlatın:**
-    * Windows için:
-        ```bash
-        tetris.exe
-        ```
-    * Mac/Linux için:
-        ```bash
-        ./tetris
-        ```
+Start the game by selecting **"1. Tetris Oyna"** from the menu and entering the desired dimensions.
 
-## 🎮 Nasıl Oynanır?
+### Controls
+During the game, the system waits for a numerical input. This value is used for both placing and rotating the block:
 
-Oyun başlatıldığında menüden **"1. Tetris Oyna"** seçeneği seçilir ve boyutlar girilir. Oyun içi kontroller şu şekildedir:
-
-### Kontrol Şeması
-Oyun sırasında sistem sizden bir sayısal değer (input) bekler. Bu değer hem yerleştirme hem de döndürme için kullanılır:
-
-| Girdi Tipi | Açıklama | Örnek |
+| Input Type | Description | Example |
 | :--- | :--- | :--- |
-| **Pozitif Sayı** | Bloğu belirtilen sütuna yerleştirir. | `3` (Bloğu 3. sütuna atar) |
-| **Negatif Sayı** | Bloğu saat yönünde döndürür. | `-1` (1 kez döndür), `-2` (2 kez döndür) |
-| **0 (Sıfır)** | Oyunu sonlandırır ve ana menüye döner. | `0` |
+| **Positive Number** | Places the block in the specified column. | `3` (Drops block in column 3) |
+| **Negative Number** | Rotates the block clockwise. | `-1` (Rotate once), `-2` (Rotate twice) |
+| **0 (Zero)** | Ends the game and returns to the main menu. | `0` |
 
-### Puanlama Mantığı
-Puan formülü şu şekildedir:
-`Puan = (Taban Genişliği * 100) / (Yükseklik - 1)`
-Zorluk seviyesi (dar ve yüksek haritalar) arttıkça puan katsayısı değişebilir.
+### Scoring Logic
+The score formula is:
+`Score = (Base Width * 100) / (Height - 1)`
+The score coefficient changes based on the difficulty (narrow and tall maps yield different points).
 
-## 📸 Ekran Görüntüsü
+## 📸 Screenshots
 
-### 1. Ana Menü
-![Ana Menü](screenshots/menu.png)
+### 1. Main Menu
+![Main Menu](screenshots/menu.png)
 
-### 2. Oyun Başlangıcı
-![Başlangıç](screenshots/game_start.png)
+### 2. Game Start
+![Game Start](screenshots/game_start.png)
 
-### 3. Oynanış Görüntüleri
-![Oynanış 1](screenshots/gaming1.png)
-![Oynanış 2](screenshots/gaming2.png)
+### 3. Gameplay
+![Gameplay 1](screenshots/gaming1.png)
+![Gameplay 2](screenshots/gaming2.png)
 
-## 💻 Geliştirici
+## 👤 Author
 
-* **Gürsel Uyanık** - *Bilgisayar Mühendisliği Öğrencisi*
-* GitHub: [github.com/1Gursel8]
+**Gürsel Uyanık**
+* Computer Engineering Student
+* GitHub: [1Gursel8](https://github.com/1Gursel8)
 
 ---
-*Bu proje eğitim amaçlı geliştirilmiştir.*
+*This project was developed for educational purposes.*

@@ -1,7 +1,5 @@
 # C Console Tetris Game
 
-![Language](https://img.shields.io/badge/language-C-blue.svg)
-
 This project is a dynamic Tetris game developed using the C programming language, designed to run on the command line (console/terminal). It demonstrates matrix manipulation, memory management, and core game algorithm logic.
 
 ## 🚀 Features
